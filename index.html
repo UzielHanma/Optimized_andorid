@@ -1,0 +1,51 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>HYPER-CORE // ANDROID OPTIMIZER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <div id="forge-app">
+        <header class="cinematic-header">
+            <h1 class="glitch-text" data-text="NEURAL-CORE">NEURAL-CORE</h1>
+            <p class="subtitle">SISTEMA DE ACELERACIÓN CUÁNTICA V3</p>
+        </header>
+
+        <main class="bento-grid">
+            <div class="glass-card status-card">
+                <div class="core-display">
+                    <svg viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="45" class="pulse-ring"></circle>
+                        <text x="50%" y="50%" id="speed-val">100%</text>
+                    </svg>
+                </div>
+                <h3>VELOCIDAD ACTUAL</h3>
+            </div>
+
+            <div class="glass-card monitor-card">
+                <div class="stat-row"><span>CPU FREQUENCY</span><span class="value" id="cpu-stat">4.2 GHz</span></div>
+                <div class="stat-row"><span>RAM FLUSH</span><span class="value" id="ram-stat">0.2 GB</span></div>
+                <div class="stat-row"><span>LATENCY</span><span class="value" id="ping-stat">2ms</span></div>
+            </div>
+
+            <div class="glass-card action-card" onclick="forgeCore.initOptimization()">
+                <div class="btn-forge">
+                    <span>FORZAR OPTIMIZACIÓN 300%</span>
+                </div>
+            </div>
+
+            <div class="glass-card log-card">
+                <div id="console-logs">
+                    > SYSTEM_READY...<br>
+                    > WAITING_FOR_INPUT...
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="forge-core.js"></script>
+</body>
+</html>
